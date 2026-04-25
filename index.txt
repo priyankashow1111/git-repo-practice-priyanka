@@ -1,0 +1,13 @@
+Java Questions and Answers
+==========================
+
+Q1: What is Java?
+A1: Java is a high-level, object-oriented programming language that follows
+    the "Write Once, Run Anywhere" (WORA) principle using the JVM.
+
+Q2: What are the main features of Java?
+A2: Object-Oriented, Platform Independent, Simple, Secure, Robust,
+    Multithreaded, Portable, and High Performance.
+
+Q3: What is the difference between JDK, JRE, and JVM?
+A3: JVM executes bytecode. JRE = JVM + libraries. JDK = JRE + dev tools.
